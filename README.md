@@ -2,6 +2,8 @@
 
 This is a small new year project I made using HTML, CSS and JavaScript. It's a page with a desk, a few objects on it, and a magnifying glass. The idea was to make a new year greeting that's a bit more fun than just sending a text.
 
+![Magnify](sample.png)
+
 ## What I did
 
 - Made a desk scene in HTML with six objects on it: website, drawing, song, list, photo and ticket.
